@@ -11,7 +11,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create0(): tupleref
+  export declare function create(): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -19,7 +19,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create1(arg0: unknown): tupleref
+  export declare function create1<A>(arg0: A): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -27,7 +27,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create2(arg0: unknown, arg1: unknown): tupleref
+  export declare function create2<A, B>(arg0: A, arg1: B): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -35,7 +35,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create3(arg0: unknown, arg1: unknown, arg2: unknown): tupleref
+  export declare function create3<A, B, C>(arg0: A, arg1: B, arg2: C): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -43,7 +43,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create4(arg0: unknown, arg1: unknown, arg2: unknown, arg3: unknown): tupleref
+  export declare function create4<A, B, C, D>(arg0: A, arg1: B, arg2: C, arg3: D): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -51,7 +51,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create5(arg0: unknown, arg1: unknown, arg2: unknown, arg3: unknown, arg4: unknown): tupleref
+  export declare function create5<A, B, C, D, E>(arg0: A, arg1: B, arg2: C, arg3: D, arg4: E): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -59,7 +59,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create6(arg0: unknown, arg1: unknown, arg2: unknown, arg3: unknown, arg4: unknown, arg5: unknown): tupleref
+  export declare function create6<A, B, C, D, E, F>(arg0: A, arg1: B, arg2: C, arg3: D, arg4: E, arg5: F): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -67,7 +67,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create7(arg0: unknown, arg1: unknown, arg2: unknown, arg3: unknown, arg4: unknown, arg5: unknown, arg6: unknown): tupleref
+  export declare function create7<A, B, C, D, E, F, G>(arg0: A, arg1: B, arg2: C, arg3: D, arg4: E, arg5: F, arg6: G): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -75,7 +75,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create8(arg0: unknown, arg1: unknown, arg2: unknown, arg3: unknown, arg4: unknown, arg5: unknown, arg6: unknown, arg7: unknown): tupleref
+  export declare function create8<A, B, C, D, E, F, G, H>(arg0: A, arg1: B, arg2: C, arg3: D, arg4: E, arg5: F, arg6: G, arg7: H): tupleref
 
   /**
    * Create a new tuple with the given arguments
@@ -83,7 +83,7 @@ export namespace tuples {
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
-  export declare function create9(arg0: unknown, arg1: unknown, arg2: unknown, arg3: unknown, arg4: unknown, arg5: unknown, arg6: unknown, arg7: unknown, arg8: unknown): tupleref
+  export declare function create9<A, B, C, D, E, F, G, H, I>(arg0: A, arg1: B, arg2: C, arg3: D, arg4: E, arg5: F, arg6: G, arg7: H, arg8: I): tupleref
 
   /**
    * Get the length of the given tuple

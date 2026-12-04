@@ -32,7 +32,7 @@ export namespace records {
    */
   // @ts-ignore: decorator
   @external("records", "set")
-  export declare function set(record: recordref, key: textref, value: unknown): void
+  export declare function set<T>(record: recordref, key: textref, value: T): void
 
   /**
    * Concatenate two records (e.g. {...left, ...right} in JavaScript)

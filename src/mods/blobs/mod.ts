@@ -124,7 +124,7 @@ export namespace blobs {
    */
   // @ts-ignore: decorator
   @external("blobs", "encode")
-  export declare function encode(value: unknown): blobref
+  export declare function encode<T>(value: T): blobref
 
   /**
    * Decode the given blob into a value of type T (assuming it was encoded from a value of type T)

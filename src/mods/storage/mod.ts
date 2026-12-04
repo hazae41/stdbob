@@ -9,7 +9,7 @@ export namespace storage {
    */
   // @ts-ignore: decorator
   @external("storage", "get")
-  export declare function get<T>(key: unknown): T
+  export declare function get<K, V>(key: K): V
 
   /**
    * Set the value associated with the given key
@@ -18,6 +18,6 @@ export namespace storage {
    */
   // @ts-ignore: decorator
   @external("storage", "set")
-  export declare function set(key: unknown, value: unknown): void
+  export declare function set<K, V>(key: K, value: V): void
 
 }
