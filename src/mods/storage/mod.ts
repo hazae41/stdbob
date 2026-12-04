@@ -1,17 +1,15 @@
-import { packref } from "../mod";
-
 /**
  * Persistent public key-value storage
  */
 export namespace storage {
 
   /**
-   * Get the value associated with the given key in a 1-sized pack or null if not found
+   * Get the value associated with the given key in a 1-sized tuple or null if not found
    * @param key 
    */
   // @ts-ignore: decorator
   @external("storage", "get")
-  export declare function get<K>(key: K): packref
+  export declare function get<T>(key: unknown): T
 
   /**
    * Set the value associated with the given key
@@ -20,6 +18,6 @@ export namespace storage {
    */
   // @ts-ignore: decorator
   @external("storage", "set")
-  export declare function set<K, V>(key: K, value: V): void
+  export declare function set(key: unknown, value: unknown): void
 
 }
