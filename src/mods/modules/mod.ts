@@ -23,7 +23,7 @@ export namespace modules {
   export declare function load(module: textref): blobref
 
   /**
-   * Call the given method of the given module with the given parameters then return the result in a 1-sized tuple
+   * Call the given method of the given module with the given parameters then return the result
    * @param module 
    * @param method 
    * @param params 

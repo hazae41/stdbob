@@ -4,7 +4,7 @@
 export namespace storage {
 
   /**
-   * Get the value associated with the given key in a 1-sized tuple or null if not found
+   * Get the value associated with the given key or null if not found
    * @param key 
    */
   // @ts-ignore: decorator

@@ -7,10 +7,10 @@ export namespace sha256 {
 
   /**
    * The SHA-256 digest of the given payload
-   * @param payload 
+   * @param message 
    */
   // @ts-ignore: decorator
   @external("sha256", "digest")
-  export declare function digest(payload: blobref): blobref
+  export declare function digest(message: blobref): blobref
 
 }

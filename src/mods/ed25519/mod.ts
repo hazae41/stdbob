@@ -7,12 +7,12 @@ export namespace ed25519 {
 
   /**
    * Verify that the given signature is valid for the given payload and public key
-   * @param pubkey 
+   * @param identity 
    * @param signature 
-   * @param payload 
+   * @param message 
    */
   // @ts-ignore: decorator
   @external("ed25519", "verify")
-  export declare function verify(pubkey: blobref, signature: blobref, payload: blobref): bool
+  export declare function verify(identity: blobref, signature: blobref, message: blobref): bool
 
 }

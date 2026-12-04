@@ -1,3 +1,4 @@
+import { tupleref } from "../mod";
 import { textref } from "../texts/mod";
 
 export type recordref = externref
@@ -42,5 +43,14 @@ export namespace records {
   // @ts-ignore: decorator
   @external("records", "concat")
   export declare function concat(left: recordref, right: recordref): recordref
+
+  /**
+   * Get the entries of a given record
+   * @param record 
+   * @param index 
+   */
+  // @ts-ignore: decorator
+  @external("records", "entries")
+  export declare function entries(record: recordref): tupleref
 
 }
