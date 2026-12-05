@@ -1,3 +1,5 @@
+import { wrapref } from "../wraps/mod";
+
 export type tupleref = externref
 
 /**
@@ -7,7 +9,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -15,7 +16,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -23,7 +23,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -31,7 +30,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -39,7 +37,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -47,7 +44,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -55,7 +51,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -63,7 +58,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -71,7 +65,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -79,7 +72,6 @@ export namespace tuples {
 
   /**
    * Create a new tuple with the given arguments
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("tuples", "create")
@@ -87,25 +79,20 @@ export namespace tuples {
 
   /**
    * Get the length of the given tuple
-   * @param tuple 
    */
   // @ts-ignore: decorator: decorator
   @external("tuples", "length")
   export declare function length(tuple: tupleref): i32
 
   /**
-   * Get the value at the given index in the given tuple
-   * @param tuple 
-   * @param index 
+   * Get the value at the given index in the given tuple into a wrapref or null if not found
    */
   // @ts-ignore: decorator
   @external("tuples", "get")
-  export declare function get<T>(tuple: tupleref, index: i32): T
+  export declare function get(tuple: tupleref, index: i32): wrapref
 
   /**
    * Concatenate two tuples (e.g. [...left, ...right] in JavaScript)
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("tuples", "concat")
@@ -113,9 +100,6 @@ export namespace tuples {
 
   /**
    * Slice the given tuple from the given start index (inclusive) to the given until index (exclusive)
-   * @param tuple 
-   * @param start 
-   * @param until 
    */
   // @ts-ignore: decorator
   @external("tuples", "slice")

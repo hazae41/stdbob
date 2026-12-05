@@ -1,20 +1,19 @@
+import { wrapref } from "../wraps/mod";
+
 /**
  * Persistent public key-value storage
  */
 export namespace storage {
 
   /**
-   * Get the value associated with the given key or null if not found
-   * @param key 
+   * Get the value associated with the given key in a wrapref or null if not found
    */
   // @ts-ignore: decorator
   @external("storage", "get")
-  export declare function get<K, V>(key: K): V
+  export declare function get<K>(key: K): wrapref
 
   /**
    * Set the value associated with the given key
-   * @param key 
-   * @param value 
    */
   // @ts-ignore: decorator
   @external("storage", "set")

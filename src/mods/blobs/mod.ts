@@ -1,4 +1,5 @@
 import { textref } from "../texts/mod"
+import { wrapref } from "../wraps/mod"
 
 export type blobref = externref
 
@@ -17,8 +18,6 @@ export namespace blobs {
 
   /**
    * Save the given buffer into a blob
-   * @param buffer 
-   * @returns 
    */
   export function save(buffer: ArrayBuffer): blobref {
     const bytes = Uint8Array.wrap(buffer)
@@ -30,8 +29,6 @@ export namespace blobs {
 
   /**
    * Load the given blob into a buffer
-   * @param blob 
-   * @returns 
    */
   export function load(blob: blobref): ArrayBuffer {
     const bytes = new Uint8Array(length(blob))
@@ -43,7 +40,6 @@ export namespace blobs {
 
   /**
    * The length of the given blob
-   * @param blob 
    */
   // @ts-ignore: decorator
   @external("blobs", "length")
@@ -51,8 +47,6 @@ export namespace blobs {
 
   /**
    * Concatenate two blobs
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("blobs", "concat")
@@ -60,8 +54,6 @@ export namespace blobs {
 
   /**
    * True if left and right have the same data
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("blobs", "equals")
@@ -69,8 +61,6 @@ export namespace blobs {
 
   /**
    * True if the data in haystack contains the data in needle (at any offset)
-   * @param haystack 
-   * @param needle 
    */
   // @ts-ignore: decorator
   @external("blobs", "includes")
@@ -78,9 +68,6 @@ export namespace blobs {
 
   /**
    * Slice the given blob from start (inclusive) to until (exclusive)
-   * @param blob 
-   * @param start 
-   * @param until 
    */
   // @ts-ignore: decorator
   @external("blobs", "slice")
@@ -88,7 +75,6 @@ export namespace blobs {
 
   /**
    * Create a blob from a base-16 string
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("blobs", "from_base16")
@@ -96,7 +82,6 @@ export namespace blobs {
 
   /**
    * Convert a blob to a base-16 string
-   * @param blob 
    */
   // @ts-ignore: decorator
   @external("blobs", "to_base16")
@@ -104,7 +89,6 @@ export namespace blobs {
 
   /**
    * Create a blob from a base-64 string
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("blobs", "from_base64")
@@ -112,7 +96,6 @@ export namespace blobs {
 
   /**
    * Convert a blob to a base-64 string
-   * @param blob 
    */
   // @ts-ignore: decorator
   @external("blobs", "to_base64")
@@ -120,18 +103,16 @@ export namespace blobs {
 
   /**
    * Encode the given value into a blob
-   * @param value 
    */
   // @ts-ignore: decorator
   @external("blobs", "encode")
   export declare function encode<T>(value: T): blobref
 
   /**
-   * Decode the given blob into a value of type T (assuming it was encoded from a value of type T)
-   * @param blob 
+   * Decode the given blob into a value of type T (assuming it was encoded from a value of type T) in a in a wrapref or null if it failed
    */
   // @ts-ignore: decorator
   @external("blobs", "decode")
-  export declare function decode<T>(blob: blobref): T
+  export declare function decode(blob: blobref): wrapref
 
 }

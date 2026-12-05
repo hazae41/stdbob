@@ -1,6 +1,7 @@
 import { blobref } from "../blobs/mod"
 import { textref } from "../texts/mod"
 import { tupleref } from "../tuples/mod"
+import { wrapref } from "../wraps/mod"
 
 /**
  * Modules have an address and can be called by other modules
@@ -16,26 +17,20 @@ export namespace modules {
 
   /**
    * Get the code of the given module
-   * @param module 
    */
   // @ts-ignore: decorator
   @external("modules", "load")
   export declare function load(module: textref): blobref
 
   /**
-   * Call the given method of the given module with the given parameters then return the result
-   * @param module 
-   * @param method 
-   * @param params 
+   * Call the given method of the given module with the given parameters then return the result in a wrapref or null if it failed
    */
   // @ts-ignore: decorator
   @external("modules", "call")
-  export declare function call<T>(module: textref, method: textref, params: tupleref): T
+  export declare function call(module: textref, method: textref, params: tupleref): wrapref
 
   /**
    * Create a new module with the given code and salt then return its address
-   * @param code 
-   * @param salt 
    */
   // @ts-ignore: decorator
   @external("modules", "create")

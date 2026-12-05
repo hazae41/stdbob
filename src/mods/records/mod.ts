@@ -1,5 +1,6 @@
 import { tupleref } from "../mod";
 import { textref } from "../texts/mod";
+import { wrapref } from "../wraps/mod";
 
 export type recordref = externref
 
@@ -10,26 +11,20 @@ export namespace records {
 
   /**
    * Create a new record
-   * @param arg0 
    */
   // @ts-ignore: decorator
   @external("records", "create")
   export declare function create(): recordref
 
   /**
-   * Get the value at the given index in the given record
-   * @param record 
-   * @param index 
+   * Get the value at the given index in the given record in a wrapref or null if not found
    */
   // @ts-ignore: decorator
   @external("records", "get")
-  export declare function get<T>(record: recordref, key: textref): T
+  export declare function get(record: recordref, key: textref): wrapref
 
   /**
    * Set the value at the given index in the given record
-   * @param record 
-   * @param index 
-   * @param value 
    */
   // @ts-ignore: decorator
   @external("records", "set")
@@ -37,8 +32,6 @@ export namespace records {
 
   /**
    * Concatenate two records (e.g. {...left, ...right} in JavaScript)
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("records", "concat")
@@ -46,8 +39,6 @@ export namespace records {
 
   /**
    * Get the entries of a given record
-   * @param record 
-   * @param index 
    */
   // @ts-ignore: decorator
   @external("records", "entries")

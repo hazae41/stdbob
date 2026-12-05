@@ -21,7 +21,6 @@ export namespace env {
 
   /**
    * Stop execution with the given message
-   * @param message 
    */
   // @ts-ignore: decorator
   @external("env", "panic")

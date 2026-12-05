@@ -9,7 +9,6 @@ export namespace texts {
 
   /**
    * The length of the given text
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("texts", "length")
@@ -17,8 +16,6 @@ export namespace texts {
 
   /**
    * Concatenate two texts
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("texts", "concat")
@@ -26,8 +23,6 @@ export namespace texts {
 
   /**
    * True if left and right are equal
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("texts", "equals")
@@ -35,8 +30,6 @@ export namespace texts {
 
   /**
    * True if left includes right (at any offset)
-   * @param haystack 
-   * @param needle 
    */
   // @ts-ignore: decorator
   @external("texts", "includes")
@@ -44,9 +37,6 @@ export namespace texts {
 
   /**
    * Slice the given text from start (inclusive) to until (exclusive)
-   * @param text 
-   * @param start 
-   * @param until 
    */
   // @ts-ignore: decorator
   @external("texts", "slice")
@@ -54,7 +44,6 @@ export namespace texts {
 
   /**
    * Create a text from a UTF-8 blob
-   * @param blob 
    */
   // @ts-ignore: decorator
   @external("texts", "from_utf8")
@@ -62,7 +51,6 @@ export namespace texts {
 
   /**
    * Convert a text to a UTF-8 blob
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("texts", "to_utf8")
@@ -70,7 +58,6 @@ export namespace texts {
 
   /**
    * Convert the given text to uppercase
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("texts", "to_uppercase")
@@ -78,7 +65,6 @@ export namespace texts {
 
   /**
    * Convert the given text to lowercase
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("texts", "to_lowercase")
@@ -86,7 +72,6 @@ export namespace texts {
 
   /**
    * Trim the given text by removing whitespace from both ends
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("texts", "trim")
@@ -94,7 +79,6 @@ export namespace texts {
 
   /**
    * Create a text from a string
-   * @param string 
    * @returns 
    */
   export function fromString(string: string): textref {
@@ -108,7 +92,6 @@ export namespace texts {
 
   /**
    * Convert a text to a string
-   * @param text 
    * @returns 
    */
   export function toString(text: textref): string {

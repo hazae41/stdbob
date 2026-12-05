@@ -7,7 +7,6 @@ export namespace sha256 {
 
   /**
    * The SHA-256 digest of the given payload
-   * @param message 
    */
   // @ts-ignore: decorator
   @external("sha256", "digest")

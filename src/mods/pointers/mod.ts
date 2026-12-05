@@ -5,7 +5,6 @@ export namespace pointers {
 
   /**
    * Convert an externref to an i32 index
-   * @param ref 
    */
   // @ts-ignore: decorator
   @external("pointers", "numerize")
@@ -13,7 +12,6 @@ export namespace pointers {
 
   /**
    * Convert an i32 index back to an externref
-   * @param index 
    */
   // @ts-ignore: decorator
   @external("pointers", "denumerize")

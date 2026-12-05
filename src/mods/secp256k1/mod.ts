@@ -7,9 +7,6 @@ export namespace secp256k1 {
 
   /**
    * Verify that the given signature is valid for the given payload and public key
-   * @param identity 
-   * @param signature 
-   * @param payload 
    */
   // @ts-ignore: decorator
   @external("secp256k1", "verify")
@@ -17,8 +14,6 @@ export namespace secp256k1 {
 
   /**
    * Recover the public key from the given signature and payload
-   * @param signature 
-   * @param payload 
    */
   // @ts-ignore: decorator
   @external("secp256k1", "recover")

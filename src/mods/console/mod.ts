@@ -7,7 +7,6 @@ export namespace console {
 
   /**
    * Log the given message to the console
-   * @param message 
    */
   // @ts-ignore: decorator
   @external("console", "log")

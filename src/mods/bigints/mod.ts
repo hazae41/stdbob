@@ -86,7 +86,6 @@ export namespace bigints {
 
   /**
    * Increment a bigint by 1n
-   * @param value
    */
   // @ts-ignore: decorator
   @external("bigints", "inc")
@@ -94,7 +93,6 @@ export namespace bigints {
 
   /**
    * Decrement a bigint by 1n
-   * @param value 
    */
   // @ts-ignore: decorator
   @external("bigints", "dec")
@@ -102,7 +100,6 @@ export namespace bigints {
 
   /**
    * Negate a bigint
-   * @param value 
    */
   // @ts-ignore: decorator
   @external("bigints", "neg")
@@ -110,8 +107,6 @@ export namespace bigints {
 
   /**
    * Add left and right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "add")
@@ -119,8 +114,6 @@ export namespace bigints {
 
   /**
    * Subtract right from left
-   * @param left
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "sub")
@@ -128,8 +121,6 @@ export namespace bigints {
 
   /**
    * Multiply left by right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "mul")
@@ -137,8 +128,6 @@ export namespace bigints {
 
   /**
    * Divide left by right (throw if right is zero)
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "div")
@@ -146,8 +135,6 @@ export namespace bigints {
 
   /**
    * Raise left to the power of right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "pow")
@@ -155,8 +142,6 @@ export namespace bigints {
 
   /**
    * Remainder of left divided by right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "mod")
@@ -164,8 +149,6 @@ export namespace bigints {
 
   /**
    * True if left is less than right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "lt")
@@ -173,8 +156,6 @@ export namespace bigints {
 
   /**
    * True if left is less than or equal to right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "lte")
@@ -182,8 +163,6 @@ export namespace bigints {
 
   /**
    * True if left is greater than right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "gt")
@@ -191,8 +170,6 @@ export namespace bigints {
 
   /**
    * True if left is greater than or equal to right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "gte")
@@ -200,8 +177,6 @@ export namespace bigints {
 
   /**
    * True if left is equal to right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "eq")
@@ -209,8 +184,6 @@ export namespace bigints {
 
   /**
    * True if left is not equal to right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "neq")
@@ -218,8 +191,6 @@ export namespace bigints {
 
   /**
    * The smaller of left and right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "min")
@@ -227,8 +198,6 @@ export namespace bigints {
 
   /**
    * The larger of left and right
-   * @param left 
-   * @param right 
    */
   // @ts-ignore: decorator
   @external("bigints", "max")
@@ -236,7 +205,6 @@ export namespace bigints {
 
   /**
    * Create a bigint from a base-16 string
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("bigints", "from_base16")
@@ -244,7 +212,6 @@ export namespace bigints {
 
   /**
    * Convert a bigint to a base-16 string
-   * @param bigint 
    */
   // @ts-ignore: decorator
   @external("bigints", "to_base16")
@@ -252,7 +219,6 @@ export namespace bigints {
 
   /**
    * Create a bigint from a base-10 string
-   * @param text 
    */
   // @ts-ignore: decorator
   @external("bigints", "from_base10")
@@ -260,7 +226,6 @@ export namespace bigints {
 
   /**
    * Convert a bigint to a base-10 string
-   * @param bigint 
    */
   // @ts-ignore: decorator
   @external("bigints", "to_base10")
@@ -268,7 +233,6 @@ export namespace bigints {
 
   /**
    * Create a bigint from a 64-bit integer
-   * @param bigint 
    */
   // @ts-ignore: decorator
   @external("bigints", "identity")
@@ -276,7 +240,6 @@ export namespace bigints {
 
   /**
    * Convert a bigint to a 64-bit integer
-   * @param bigint 
    */
   // @ts-ignore: decorator
   @external("bigints", "identity")
