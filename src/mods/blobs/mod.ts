@@ -1,5 +1,4 @@
 import { textref } from "../texts/mod"
-import { wrapref } from "../wraps/mod"
 
 export type blobref = externref
 
@@ -109,10 +108,10 @@ export namespace blobs {
   export declare function encode<T>(value: T): blobref
 
   /**
-   * Decode the given blob into a value of type T (assuming it was encoded from a value of type T) in a in a wrapref or null if it failed
+   * Decode the given blob into a value of type T (assuming it was encoded from a value of type T)
    */
   // @ts-ignore: decorator
   @external("blobs", "decode")
-  export declare function decode(blob: blobref): wrapref
+  export declare function decode<T>(blob: blobref): T
 
 }

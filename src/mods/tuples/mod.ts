@@ -85,7 +85,7 @@ export namespace tuples {
   export declare function length(tuple: tupleref): i32
 
   /**
-   * Get the value at the given index in the given tuple into a wrapref or null if not found
+   * Get the value at the given index in the given tuple in a wrapref or null if not found
    */
   // @ts-ignore: decorator
   @external("tuples", "get")
