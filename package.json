@@ -6,10 +6,7 @@
   "repository": "github:hazae41/stdbob",
   "author": "hazae41",
   "license": "MIT",
-  "scripts": {
-    "prepack": "rm -rf ./out && asc ./src/bin.ts -o ./out/bin.wasm --runtime stub --enable reference-types"
-  },
   "devDependencies": {
-    "assemblyscript": "^0.28.9"
+    "assemblyscript": "^0.28.21"
   }
 }

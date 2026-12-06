@@ -4,8 +4,5 @@
     "module": "preserve",
     "moduleResolution": "bundler",
     "strict": true
-  },
-  "include": [
-    "./**/*.ts"
-  ]
+  }
 }
