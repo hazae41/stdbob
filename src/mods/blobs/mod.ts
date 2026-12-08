@@ -18,23 +18,19 @@ export namespace blobs {
   /**
    * Save the given buffer into a blob
    */
-  export function save(buffer: ArrayBuffer): blobref {
-    const bytes = Uint8Array.wrap(buffer)
-
-    const reference = $save(<i32>bytes.dataStart, bytes.byteLength)
-
-    return reference
+  export function save(data: Uint8Array): blobref {
+    return $save(<i32>data.dataStart, data.byteLength)
   }
 
   /**
    * Load the given blob into a buffer
    */
-  export function load(blob: blobref): ArrayBuffer {
+  export function load(blob: blobref): Uint8Array {
     const bytes = new Uint8Array(length(blob))
 
     $load(blob, <i32>bytes.dataStart)
 
-    return bytes.buffer
+    return bytes
   }
 
   /**
