@@ -34,6 +34,13 @@ export namespace blobs {
   }
 
   /**
+   * Create a new blob of given length
+   */
+  // @ts-ignore: decorator
+  @external("blobs", "create")
+  export declare function create(length: i32): blobref
+
+  /**
    * The length of the given blob
    */
   // @ts-ignore: decorator
