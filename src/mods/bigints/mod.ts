@@ -244,7 +244,7 @@ export namespace bigints {
    */
   // @ts-ignore: decorator
   @external("bigints", "identity")
-  export declare function fromInt64(bigint: i64): bigintref
+  export declare function fromInt64(value: i64): bigintref
 
   /**
    * Convert a bigint to a 64-bit integer
@@ -256,16 +256,16 @@ export namespace bigints {
   /**
    * Create a bigint from a 32-bit integer
    */
-  // @ts-ignore: decorator
-  @external("bigints", "identity")
-  export declare function fromInt32(bigint: i32): bigintref
+  export function fromInt32(value: i32): bigintref {
+    return fromInt64(<i64>value)
+  }
 
   /**
    * Convert a bigint to a 32-bit integer
    */
-  // @ts-ignore: decorator
-  @external("bigints", "identity")
-  export declare function toInt32(bigint: bigintref): i32
+  export function toInt32(bigint: bigintref): i32 {
+    return <i32>toInt64(bigint)
+  }
 
   /**
    * Convert a bigint to a raw blob
