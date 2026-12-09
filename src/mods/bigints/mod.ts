@@ -106,6 +106,13 @@ export namespace bigints {
   export declare function neg(value: bigintref): bigintref
 
   /**
+   * Absolute value of a bigint
+   */
+  // @ts-ignore: decorator
+  @external("bigints", "abs")
+  export declare function abs(value: bigintref): bigintref
+
+  /**
    * Add left and right
    */
   // @ts-ignore: decorator
