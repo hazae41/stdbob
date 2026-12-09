@@ -79,7 +79,6 @@ export namespace texts {
 
   /**
    * Create a text from a string
-   * @returns 
    */
   export function fromString(string: string): textref {
     const utf8 = Uint8Array.wrap(String.UTF8.encode(string))
@@ -92,7 +91,6 @@ export namespace texts {
 
   /**
    * Convert a text to a string
-   * @returns 
    */
   export function toString(text: textref): string {
     const blob = toUtf8(text)

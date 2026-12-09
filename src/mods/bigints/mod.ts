@@ -1,3 +1,4 @@
+import { blobref, blobs } from "../mod"
 import { textref } from "../texts/mod"
 
 export type bigintref = externref
@@ -251,5 +252,33 @@ export namespace bigints {
   // @ts-ignore: decorator
   @external("bigints", "identity")
   export declare function toInt64(bigint: bigintref): i64
+
+  /**
+   * Create a bigint from a 32-bit integer
+   */
+  // @ts-ignore: decorator
+  @external("bigints", "identity")
+  export declare function fromInt32(bigint: i32): bigintref
+
+  /**
+   * Convert a bigint to a 32-bit integer
+   */
+  // @ts-ignore: decorator
+  @external("bigints", "identity")
+  export declare function toInt32(bigint: bigintref): i32
+
+  /**
+   * Convert a bigint to a raw blob
+   */
+  export function toBlob(bigint: bigintref): blobref {
+    return blobs.fromBase16(bigints.toBase16(bigint))
+  }
+
+  /**
+   * Convert a raw blob to a bigint
+   */
+  export function fromBlob(blob: blobref): bigintref {
+    return bigints.fromBase16(blobs.toBase16(blob))
+  }
 
 }
